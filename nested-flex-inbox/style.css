@@ -1,0 +1,139 @@
+body {
+    font-family: 'sans-serif';
+    line-height: 20px;
+}
+
+.inbox-container {
+    max-width: 600px;
+    background-color: white;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.25);
+    border-radius: 4px;
+}
+
+.header-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 8px;
+    padding-left: 16px;
+    padding-right: 16px;
+}
+
+.filter-box {
+   width: 200px; 
+   padding-left: 10px;
+   padding-right: 10px;
+   padding-top: 5px;
+   padding-bottom: 5px;
+   border-radius: 4px;
+   border: 1px solid;
+}
+
+.message-row {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    padding: 16px 20px;
+    gap: 14px;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.25);
+    border-radius: 4px;
+    margin-left: 16px;
+    margin-right: 16px;
+    margin-top: 8px;
+    margin-bottom: 8px;
+}
+
+.outer-box {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.sender-avatar {
+    width: 50px;
+}
+
+.avatar {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.message-content {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.message-header {
+    display: flex;
+    flex: 1;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.sender-name {
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.pill-mentor {
+    background-color: lightyellow;
+    border-radius: 25px;
+    padding-left: 12px;
+    padding-right: 12px;
+    padding-top: 4px;
+    padding-bottom: 4px; 
+}
+
+.mentor {
+    background-color: lightblue;
+    border-radius: 25px;
+    padding-left: 12px;
+    padding-right: 12px;
+    padding-top: 4px;
+    padding-bottom: 4px; 
+}
+
+.tracker {
+    background-color: lightcoral;
+    border-radius: 25px;
+    padding-left: 12px;
+    padding-right: 12px;
+    padding-top: 4px;
+    padding-bottom: 4px; 
+}
+
+.message-title {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.message-preview-snippet, .sender-time {
+    color: rgb(120, 120, 120);
+}
+
+.mark-all-read-btn {
+    background-color: rgb(34, 59, 254);
+    border: none;
+    color: white;
+    border-radius: 4px;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    margin-left: 16px;
+    margin-bottom: 20px;
+    transition: background-color 0.15s, opacity 0.15s;
+}
+
+.mark-all-read-btn:hover {
+    background-color: rgb(17, 102, 240);
+}
+
+.mark-all-read-btn:active {
+    opacity: 0.8;
+}
